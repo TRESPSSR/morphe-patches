@@ -19,3 +19,11 @@ provided that such references:
 - Are accurate, factual, and non-misleading;
 - Do not suggest authorship by the Morphe project; and
 - Appear only in a secondary or descriptive context, not as part of the product or project name.
+
+Third-Party Attributions (GPLv3)
+--------------------------------
+The Battery Guru privacy, ad-removal, CrashGuard-removal, and APK/manifest cleanup patches under
+`patches/src/main/kotlin/app/trespssr/patches/batteryguru/` (excluding `DisableMobileAdsInitPatch.kt`)
+are adapted under the GNU General Public License v3.0 from:
+
+  https://github.com/sjshb57/Morphe-Patches

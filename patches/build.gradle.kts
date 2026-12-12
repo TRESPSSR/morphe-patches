@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.trespssr"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "TRESPSSR Patches"
+        description = "Personal patches compatible with Morphe (Battery Guru MobileAds init removal and privacy/ad-removal patches)"
+        source = "git@github.com:TRESPSSR/morphe-patches.git"
+        author = "TRESPSSR"
+        contact = "https://github.com/TRESPSSR/morphe-patches/issues"
+        website = "https://github.com/TRESPSSR/morphe-patches"
         license = "GPLv3"
     }
 }
